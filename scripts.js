@@ -18,7 +18,7 @@ function navDivider(itemNumber) {
 //Script for Substack embed
 const postCount = 3;
 const feedUrl = 'https://faith250-feed.littleplasticbrick.workers.dev/'
-const clusterWords = ["Cluster", "Association", "Institute", "Coalition", "Clergy and Faith Leaders"]
+const clusterWords = ["Cluster", "Association", "Institute", "Coalition", "Clergy and Faith Leaders", "Alliance"]
 
 async function substackEmbed() {
     if (!document.querySelector(".embed-frame")) return;
